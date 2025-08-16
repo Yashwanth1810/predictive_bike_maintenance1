@@ -20,17 +20,19 @@ wheels/
 .installed.cfg
 *.egg
 
-# Virtual environments
+# Virtual Environment
 venv/
 env/
 ENV/
 .venv/
+.env
 
 # IDE
 .vscode/
 .idea/
 *.swp
 *.swo
+*~
 
 # OS
 .DS_Store
@@ -38,27 +40,18 @@ Thumbs.db
 
 # Logs
 *.log
-logs/
 
 # Database
 *.db
 *.sqlite
+*.sqlite3
 
-# Environment files
-.env
-.env.local
-
-# Model files (if they contain sensitive data)
-# models/*.pkl
-
-# Temporary files
-*.tmp
-*.temp
-
-# Jupyter Notebook
+# Jupyter
 .ipynb_checkpoints
 
-# Coverage reports
+# Coverage
 htmlcov/
 .coverage
-.pytest_cache/
+.coverage.*
+coverage.xml
+*.cover
